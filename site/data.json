@@ -12163,6 +12163,15 @@
           "distance": 45124.3,
           "elevation_gain": 157.0,
           "moving_time": 7619.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            21459351802
+          ],
+          "count": 1,
+          "distance": 44843.1,
+          "elevation_gain": 163.0,
+          "moving_time": 7653.0
         }
       }
     }
@@ -12199,7 +12208,7 @@
       "level_8": 0
     }
   },
-  "generated_at": "2026-12-24T13:17:12.342166+00:00",
+  "generated_at": "2026-12-25T13:05:48.444657+00:00",
   "types": [
     "Ride"
   ],
