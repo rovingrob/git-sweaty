@@ -16168,5 +16168,15 @@
     "start_date_local": "2027-01-01T06:58:30Z",
     "type": "Ride",
     "year": 2027
+  },
+  {
+    "date": "2027-01-02",
+    "distance": 42825.0,
+    "elevation_gain": 512.0,
+    "id": 21550658066,
+    "moving_time": 8442.0,
+    "start_date_local": "2027-01-02T06:55:15Z",
+    "type": "Ride",
+    "year": 2027
   }
 ]
